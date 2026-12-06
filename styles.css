@@ -1,0 +1,337 @@
+:root {
+  --green-dark: #153628;
+  --green-mid: #1f4e3a;
+  --gold: #d4af37;
+  --gold-soft: #f5ebd0;
+  --bg: #f7f6f1;
+  --surface: #ffffff;
+  --text: #1c2420;
+  --muted: #5a6660;
+  --border: #e3e0d6;
+  --radius: 12px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+}
+
+.container {
+  width: 100%;
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+/* HERO */
+.hero {
+  background: linear-gradient(160deg, var(--green-dark) 0%, var(--green-mid) 100%);
+  color: #ffffff;
+  text-align: center;
+  padding: 28px 16px 22px;
+  border-bottom: 3px solid var(--gold);
+}
+
+.monogram {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 54px;
+  height: 54px;
+  border: 2px solid var(--gold);
+  border-radius: 50%;
+  color: var(--gold);
+  font-weight: 800;
+  font-size: 1.25rem;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+}
+
+.hero h1 {
+  font-size: 1.75rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.tagline {
+  font-size: 0.9rem;
+  color: #e6ece9;
+  margin-top: 4px;
+}
+
+.welcome {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 4px 14px;
+  border: 1px solid rgba(212, 175, 55, 0.55);
+  border-radius: 6px;
+  font-size: 0.85rem;
+  color: var(--gold-soft);
+}
+
+.status-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 16px;
+}
+
+.badge-open {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(255, 255, 255, 0.12);
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  background: #4ade80;
+  border-radius: 50%;
+}
+
+.btn-call {
+  display: inline-flex;
+  align-items: center;
+  background: var(--gold);
+  color: var(--green-dark);
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.9rem;
+  padding: 8px 16px;
+  border-radius: 999px;
+  min-height: 40px;
+}
+
+.takeaway-note {
+  margin-top: 14px;
+  background: #c84b31;
+  color: #ffffff;
+  font-size: 0.82rem;
+  font-weight: 600;
+  padding: 5px 12px;
+  border-radius: 6px;
+  display: inline-block;
+}
+
+/* STICKY CATEGORY BAR */
+.category-nav {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.nav-scroll {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding: 10px 16px;
+  max-width: 680px;
+  margin: 0 auto;
+  scrollbar-width: none;
+}
+
+.nav-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+.nav-scroll a {
+  flex: 0 0 auto;
+  text-decoration: none;
+  color: var(--green-dark);
+  background: var(--bg);
+  border: 1px solid var(--border);
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  min-height: 38px;
+  display: inline-flex;
+  align-items: center;
+}
+
+.nav-scroll a:active,
+.nav-scroll a:hover {
+  background: var(--green-dark);
+  color: #ffffff;
+  border-color: var(--green-dark);
+}
+
+/* MENU SECTIONS */
+.menu-section {
+  scroll-margin-top: 66px;
+  margin-top: 22px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px;
+}
+
+.menu-section h2 {
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--green-dark);
+  padding-bottom: 10px;
+  margin-bottom: 6px;
+  border-bottom: 2px solid var(--gold);
+}
+
+.menu-list {
+  list-style: none;
+}
+
+.menu-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 11px 0;
+  border-bottom: 1px dashed var(--border);
+}
+
+.menu-item:last-child {
+  border-bottom: none;
+  padding-bottom: 2px;
+}
+
+/* Phase 2 food thumbnail styling */
+.item-thumb {
+  width: 54px;
+  height: 54px;
+  object-fit: cover;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+.item-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.item-name {
+  font-weight: 600;
+  font-size: 0.98rem;
+  color: var(--text);
+}
+
+.item-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.item-price {
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--green-mid);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Phase 2 WhatsApp ordering button styling */
+.btn-order {
+  text-decoration: none;
+  background: #25d366;
+  color: #0b2e16;
+  font-weight: 700;
+  font-size: 0.8rem;
+  padding: 6px 12px;
+  border-radius: 999px;
+  min-height: 34px;
+  display: inline-flex;
+  align-items: center;
+}
+
+/* HOURS, LOCATION & FEEDBACK */
+.info-grid {
+  scroll-margin-top: 66px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+  margin-top: 22px;
+}
+
+@media (min-width: 560px) {
+  .info-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.info-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.info-card h2 {
+  font-size: 1.05rem;
+  color: var(--green-dark);
+  border-bottom: 2px solid var(--gold);
+  padding-bottom: 8px;
+}
+
+.info-card a:not(.btn-primary):not(.btn-secondary) {
+  color: var(--green-mid);
+  font-weight: 700;
+}
+
+.muted-note {
+  font-size: 0.86rem;
+  color: var(--muted);
+}
+
+.btn-primary,
+.btn-secondary {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.92rem;
+  padding: 11px 16px;
+  border-radius: 8px;
+  min-height: 44px;
+  margin-top: auto;
+}
+
+.btn-primary {
+  background: var(--green-dark);
+  color: #ffffff;
+}
+
+.btn-secondary {
+  background: var(--gold-soft);
+  color: var(--green-dark);
+  border: 1px solid var(--gold);
+}
+
+.footer {
+  text-align: center;
+  font-size: 0.82rem;
+  color: var(--muted);
+  padding: 26px 16px 34px;
+}
