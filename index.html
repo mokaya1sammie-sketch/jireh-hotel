@@ -3,99 +3,215 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Jireh Hotel Busia Town — Open 24/7. View our full restaurant menu in English & Kiswahili, plus our Wholesale & Retail Foodstuff Shop and M-Pesa locations in Busia." />
-  <title>Jireh Hotel | 24/7 Menu &amp; Busia Locations</title>
+  <meta name="description" content="Jireh Hotel Busia Town — Open 24/7. Delicious & quality meals in English & Kiswahili, plus our Wholesale & Retail Foodstuff Shop and M-Pesa outlets in Busia." />
+  <title>Jireh Hotel | 24/7 Restaurant &amp; Busia Locations</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
 
-  <!-- HERO HEADER -->
-  <header class="hero">
-    <div class="container">
-      <div class="hero-top-bar">
-        <span class="town-pill">Busia Town</span>
+  <!-- TOP NAVIGATION & LANGUAGE TOGGLE -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand">
+        <span class="brand-badge">JH</span>
+        <div>
+          <span class="brand-name">Jireh Hotel</span>
+          <span class="brand-sub">Busia Town &bull; 24/7</span>
+        </div>
+      </a>
+
+      <div class="header-actions">
+        <a href="#busia-locations" class="header-link">3 Busia Branches</a>
         <div id="lang-toggle" class="lang-toggle" role="group" aria-label="Language Switcher">
           <button type="button" class="lang-pill active" data-lang="en">EN</button>
           <button type="button" class="lang-pill" data-lang="sw">SW</button>
         </div>
       </div>
-
-      <div class="monogram" aria-hidden="true">JH</div>
-      <h1>Jireh Hotel</h1>
-      <p class="tagline" data-i18n="tagline">Fresh &bull; Tasty &bull; Quality &bull; Served Daily</p>
-      <p class="welcome" data-i18n="welcome">Welcome &mdash; Karibu Sana &bull; Busia Town</p>
-
-      <div class="status-row">
-        <span class="badge-open"><span class="dot"></span> <span data-i18n="openBadge">Open 24/7</span></span>
-        <a href="tel:+254740870507" class="btn-call" data-i18n="callBtn">Call 0740 870 507</a>
-      </div>
-
-      <p class="takeaway-note" data-i18n="takeawayNote">Takeaways &mdash; Boxed + KES 20</p>
     </div>
   </header>
 
-  <!-- STICKY CATEGORY & BRANCH NAVIGATION -->
-  <nav class="category-nav" aria-label="Menu Categories">
-    <div id="nav-scroll" class="nav-scroll"></div>
-  </nav>
+  <!-- ROSOI-STYLE SPLIT HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow" data-i18n="eyebrow">OPEN 24/7 &bull; BUSIA TOWN</span>
+        <h1 data-i18n="heroTitle">Delicious &amp; Quality Meals Served 24/7</h1>
+        <p class="hero-tagline" data-i18n="tagline">Fresh &bull; Tasty &bull; Quality &bull; Served Daily</p>
+        <p class="hero-welcome" data-i18n="welcome">Welcome &mdash; Karibu Sana &bull; Takeaways Boxed + KES 20</p>
 
-  <!-- MAIN CONTENT -->
-  <main class="container">
-
-    <!-- CATCHY VISUAL SIGNATURE DISHES SHOWCASE -->
-    <section class="specials-section" aria-labelledby="specials-heading">
-      <div class="section-header-row">
-        <div>
-          <h2 id="specials-heading" data-i18n="specialsTitle">Customer Favorites</h2>
-          <p class="section-sub" data-i18n="specialsSub">Freshly prepared 24/7 in Busia Town</p>
+        <div class="hero-buttons">
+          <a href="tel:+254740870507" class="btn-accent" data-i18n="callBtn">Call 0740 870 507</a>
+          <a href="#special-menu" class="btn-outline" data-i18n="menuCtaBtn">Explore Menu</a>
         </div>
       </div>
-      <div id="specials-grid" class="specials-scroll"></div>
-    </section>
 
-    <!-- INSTANT BILINGUAL SEARCH BAR -->
+      <!-- Overhead Platter Showcase (swaps automatically if assets/hero-platter.jpg is added) -->
+      <div class="hero-visual">
+        <div class="orbit-ring">
+          <div class="floating-badge">
+            <strong data-i18n="badgeTop">24/7</strong>
+            <span data-i18n="badgeBottom">FRESH</span>
+          </div>
+          <div class="platter-frame">
+            <img
+              src="assets/hero-platter.jpg"
+              alt="Jireh Hotel Signature Platter"
+              class="hero-photo"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+            />
+            <svg viewBox="0 0 260 260" class="hero-svg" aria-hidden="true">
+              <defs>
+                <radialGradient id="heroPlate" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="#ffffff" />
+                  <stop offset="82%" stop-color="#ebe4d3" />
+                  <stop offset="100%" stop-color="#c4b594" />
+                </radialGradient>
+              </defs>
+              <circle cx="130" cy="130" r="116" fill="url(#heroPlate)" stroke="#d4af37" stroke-width="4" />
+              <circle cx="130" cy="130" r="96" fill="none" stroke="#d4af37" stroke-width="1.2" stroke-dasharray="5 5" />
+              <!-- Spiced Pilau Mound -->
+              <circle cx="115" cy="135" r="46" fill="#c78846" />
+              <circle cx="112" cy="130" r="36" fill="#dca05d" />
+              <circle cx="102" cy="122" r="3" fill="#5c3317" />
+              <circle cx="124" cy="138" r="3" fill="#5c3317" />
+              <circle cx="114" cy="116" r="2.8" fill="#2e7d32" />
+              <circle cx="96" cy="142" r="2.8" fill="#2e7d32" />
+              <!-- Grilled Chicken Piece -->
+              <ellipse cx="158" cy="96" rx="34" ry="22" transform="rotate(24 158 96)" fill="#9e3b14" />
+              <ellipse cx="156" cy="94" rx="26" ry="15" transform="rotate(24 156 94)" fill="#c95320" />
+              <rect x="182" y="106" width="22" height="8" rx="4" transform="rotate(24 182 106)" fill="#f5ebd0" />
+              <!-- Warm Chapati Fold -->
+              <path d="M62 84 Q102 58 124 94 Q88 112 62 84 Z" fill="#efd093" stroke="#c59748" stroke-width="2" />
+              <!-- Fresh Kachumbari & Greens -->
+              <circle cx="164" cy="162" r="16" fill="#e53935" />
+              <circle cx="164" cy="162" r="10" fill="#ff8a80" />
+              <circle cx="138" cy="178" r="13" fill="#43a047" />
+              <circle cx="150" cy="184" r="10" fill="#66bb6a" />
+              <circle cx="182" cy="144" r="11" fill="#fdd835" />
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4-CARD VISUAL PROMO STRIP (ROSOI STYLE) -->
+  <section class="container promo-strip-section" aria-label="Featured Dishes">
+    <div id="promo-tiles-grid" class="promo-tiles-grid"></div>
+  </section>
+
+  <!-- KITCHEN STORY & DUAL SISTER-BUSINESS BANNERS -->
+  <section class="container story-section">
+    <div class="story-card">
+      <div class="story-visual">
+        <div class="story-emblem">
+          <span class="story-years">24/7</span>
+          <span>BUSIA TOWN</span>
+        </div>
+      </div>
+      <div class="story-content">
+        <span class="eyebrow" data-i18n="storyEyebrow">A TRUSTED KITCHEN IN BUSIA</span>
+        <h2 data-i18n="storyTitle">Hearty Kenyan Classics &amp; Fast 24/7 Service</h2>
+        <p data-i18n="storyText">
+          Whether you are dining in, grabbing a late-night takeaway box (+ KES 20), or passing through Busia Town, Jireh Hotel serves freshly prepared meals, grilled chicken, Lake Victoria fish, and natural fruit juices around the clock.
+        </p>
+      </div>
+    </div>
+
+    <!-- Dual Horizontal Banners for the 2 Sister Businesses in Busia Town -->
+    <div class="dual-banners">
+      <article class="sister-banner banner-shop">
+        <div>
+          <span class="banner-tag" data-i18n="promoShopEyebrow">SISTER BUSINESS &bull; BUSIA TOWN</span>
+          <h3 data-i18n="promoShopTitle">Wholesale &amp; Retail Foodstuffs</h3>
+          <p data-i18n="promoShopSub">Bulk sacks, bales &amp; daily household staples at a separate Busia shop.</p>
+        </div>
+        <a id="banner-shop-btn" href="#busia-locations" class="btn-banner" data-i18n="promoShopBtn">Inquire Prices</a>
+      </article>
+
+      <article class="sister-banner banner-mpesa">
+        <div>
+          <span class="banner-tag" data-i18n="promoMpesaEyebrow">SISTER BUSINESS &bull; BUSIA TOWN</span>
+          <h3 data-i18n="promoMpesaTitle">Jireh M-Pesa Shop</h3>
+          <p data-i18n="promoMpesaSub">Fast deposits, withdrawals &amp; reliable float at our Busia M-Pesa outlet.</p>
+        </div>
+        <a id="banner-mpesa-btn" href="#busia-locations" class="btn-banner" data-i18n="promoMpesaBtn">Check Float</a>
+      </article>
+    </div>
+  </section>
+
+  <!-- ROSOI "OUR SPECIAL MENU" SECTION -->
+  <section id="special-menu" class="container menu-showcase">
+    <div class="menu-header">
+      <span class="eyebrow" data-i18n="menuEyebrow">JIREH HOTEL MENU</span>
+      <h2 data-i18n="menuHeading">Our Full Menu</h2>
+    </div>
+
+    <!-- Category Tabs -->
+    <div id="category-tabs" class="category-tabs" role="tablist"></div>
+
+    <!-- Bilingual Search Bar -->
     <div class="search-bar">
       <input
         type="search"
         id="menu-search"
-        placeholder="Search dishes, drinks, or Busia branches..."
+        placeholder="Search dishes, drinks, or Swahili names..."
         aria-label="Search menu"
       />
       <button type="button" id="clear-search-btn" class="clear-btn" hidden data-i18n="clearSearch">Clear</button>
     </div>
 
-    <!-- DYNAMIC CATEGORIZED RESTAURANT MENU -->
-    <div id="menu-container"></div>
+    <!-- Menu Grid + Featured Side Card -->
+    <div class="menu-layout">
+      <div id="menu-container" class="menu-sections-wrap"></div>
 
-    <!-- CROSS-PROMO STRIP FOR SISTER BUSINESSES IN BUSIA TOWN -->
-    <section class="cross-promo-banner">
-      <div>
-        <h2 data-i18n="crossPromoTitle">Also by Jireh in Busia Town</h2>
-        <p data-i18n="crossPromoText">
-          Need bulk foodstuffs for home or your kiosk, or fast M-Pesa services? Visit our two sister locations in Busia Town.
-        </p>
-      </div>
-      <a href="#busia-locations" class="btn-promo" data-i18n="crossPromoBtn">View All 3 Busia Locations &darr;</a>
-    </section>
+      <aside class="menu-side-card">
+        <div class="side-visual">
+          <img
+            src="assets/featured-dish.jpg"
+            alt="Jireh Hotel Special"
+            class="side-photo"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+          />
+          <div class="side-art">
+            <span class="side-monogram">JH</span>
+            <p>Fresh &bull; Tasty &bull; Quality</p>
+          </div>
+        </div>
+        <div class="side-body">
+          <span class="eyebrow" data-i18n="featuredEyebrow">CHEF'S PICK &bull; 24/7</span>
+          <h3 data-i18n="featuredTitle">Fresh Fish &amp; Golden Chicken</h3>
+          <p data-i18n="featuredText">Prepared hot to order with Ugali, Pilau, Mukimo, or Chips.</p>
+          <a href="tel:+254740870507" class="btn-accent full-width" data-i18n="callBtn">Call 0740 870 507</a>
+        </div>
+      </aside>
+    </div>
+  </section>
 
-    <!-- THREE SEPARATE LOCATIONS IN BUSIA TOWN -->
-    <section id="busia-locations" class="locations-section">
+  <!-- THREE SEPARATE LOCATIONS IN BUSIA TOWN -->
+  <section id="busia-locations" class="container locations-section">
+    <div class="menu-header">
+      <span class="eyebrow" data-i18n="locationsEyebrow">3 SEPARATE BRANCHES</span>
       <h2 data-i18n="locationsHeading">Our 3 Locations in Busia Town</h2>
       <p class="section-sub" data-i18n="locationsSub">
-        Three separate branches across Busia Town serving your meals, groceries, and mobile money needs.
+        Three distinct locations across Busia Town serving your meals, wholesale/retail groceries, and M-Pesa needs.
       </p>
-      <div id="branches-grid" class="branches-grid"></div>
-    </section>
+    </div>
+    <div id="branches-grid" class="branches-grid"></div>
+  </section>
 
-    <!-- CUSTOMER FEEDBACK -->
-    <section class="feedback-card">
-      <h2 data-i18n="feedbackTitle">Customer Feedback</h2>
-      <p data-i18n="feedbackText">
-        How was your meal or service today? Tap below to message our management team directly.
-      </p>
+  <!-- CUSTOMER FEEDBACK -->
+  <section class="container">
+    <div class="feedback-card">
+      <div>
+        <h2 data-i18n="feedbackTitle">Customer Feedback</h2>
+        <p data-i18n="feedbackText">
+          How was your meal or service today? Tap below to message our team directly on WhatsApp.
+        </p>
+      </div>
       <a
         id="feedback-wa-btn"
-        class="btn-primary"
+        class="btn-accent"
         href="https://wa.me/254740870507"
         target="_blank"
         rel="noopener"
@@ -103,12 +219,13 @@
       >
         Send Feedback via WhatsApp
       </a>
-    </section>
-
-  </main>
+    </div>
+  </section>
 
   <footer class="footer">
-    <p data-i18n="footerText">&copy; 2026 Jireh Hotel &amp; Enterprises &bull; Busia Town &bull; 0740 870 507</p>
+    <div class="container">
+      <p data-i18n="footerText">&copy; 2026 Jireh Hotel &amp; Enterprises &bull; Busia Town &bull; 0740 870 507</p>
+    </div>
   </footer>
 
   <script src="data/site-data.js"></script>
